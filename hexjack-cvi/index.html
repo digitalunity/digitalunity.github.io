@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Hexjack CVI | Digital Unity</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Hexjack CVI is in technical evaluation: continuous vulnerability intelligence for software estates, with evidence-led remediation priorities and customer-controlled deployment.">
+<meta name="robots" content="noindex, follow">
+<link rel="icon" href="/assets/digital-unity-mark.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/styles.css">
+<link rel="stylesheet" href="/assets/hexjack-preview.css">
+<link rel="canonical" href="https://digitalunity.co.uk/hexjack-cvi/">
+</head>
+<body class="hexjack-preview">
+<header><a class="logo" href="/">DIGITAL UNITY</a><nav aria-label="Main navigation"><a href="/services.html">How we help</a><a href="/cases.html">Work</a><a href="/hexjack-lens/">Hexjack Lens</a><a href="/company.html">Company</a><a href="/contact.html">Contact</a></nav></header>
+<main>
+<div class="hx-crumb"><a href="/hexjack/">Hexjack</a><span aria-hidden="true"> / </span>CVI</div>
+<section class="hero wide hx-hero">
+<div><p class="eyebrow">Hexjack CVI · Continuous Vulnerability Intelligence</p><span class="hx-status eval">In development · technical evaluation</span><h1>Your software hasn't changed. Your risk might have.</h1><p class="lead">Understand which software needs attention, why it matters and what your team could do next. Hexjack CVI is being developed to continuously reassess software estates as inventory and vulnerability intelligence change.</p><div class="actions"><a class="button" href="/contact.html" data-track="hexjack-cvi-interest">Discuss CVI</a><a class="text-link" href="#how-it-works">How it is designed to work →</a></div></div>
+<div class="hx-visual" role="group" aria-label="Conceptual CVI continuous assessment flow"><p class="hx-kicker">Continuous intelligence · conceptual overview</p><div class="hx-flow"><div class="hx-node"><strong>Your configured assets</strong><small>Repositories · dependencies · images · approved inventory</small></div><div class="hx-node"><strong>Changing vulnerability intelligence</strong><small>Advisories · affected versions · vendor fixes · support lifecycle</small></div><div class="hx-arrow" aria-hidden="true">↓</div><div class="hx-node hx-core"><strong>Hexjack CVI</strong><small>Inventory · correlation · reassessment · evidence</small></div><div class="hx-arrow" aria-hidden="true">↓</div><div class="hx-node"><strong>Practical remediation priorities</strong><small>Affected assets · potential fixes · gaps · decisions for your team</small></div></div><p class="hx-caption">Intended product flow. Connector and intelligence coverage are still being qualified.</p></div>
+</section>
+<section class="wide proof-strip"><p class="eyebrow">The problem</p><h2>A security review is a moment in time. Your estate is not.</h2><p>A dependency may become vulnerable without a new deployment. Vendor fixes and support status change. A previous finding can acquire new evidence. CVI is designed to revisit both software inventory and the intelligence describing it, so teams can see emerging risk without waiting for the next manual review.</p></section>
+<section class="wide" id="how-it-works"><p class="eyebrow">How it works</p><h2>From what you have to what needs attention.</h2><div class="hx-steps">
+<article><span>01</span><h3>Configure</h3><p>Group approved assets into organisations and projects. Define read-only sources and monitoring scope.</p></article>
+<article><span>02</span><h3>Observe</h3><p>Discover supported software inventory and track changes. Make incomplete evidence visible.</p></article>
+<article><span>03</span><h3>Correlate</h3><p>Compare inventory with evolving advisory and lifecycle intelligence, even when the software has not changed.</p></article>
+<article><span>04</span><h3>Prioritise</h3><p>Bring related findings together, identify potential fixes and show the evidence and uncertainty behind recommendations.</p></article>
+</div></section>
+<section class="wide split-section"><div><p class="eyebrow">Estate visibility</p><h2>Know what has been assessed, and what hasn't.</h2></div><div><p>CVI is being developed around a common inventory model spanning repositories, local files, software bills of materials (SBOMs), container images and infrastructure evidence. Source, deployed and running software are different kinds of evidence, and a repository alone does not establish what is running.</p><p>Coverage, freshness, failed scans and unsupported formats matter just as much as findings. A lack of reported vulnerabilities is not proof of safety. The product is designed to withhold misleading posture scores when evidence or intelligence is insufficient.</p></div></section>
+<section class="wide"><p class="eyebrow">Remediation intelligence</p><h2>Fewer decisions to untangle. More useful evidence.</h2><div class="hx-compare" role="group" aria-label="Illustrative questions and intended CVI response">
+<div class="hx-compare-row"><strong>What a team needs to know</strong><strong>What CVI aims to provide</strong></div>
+<div class="hx-compare-row"><p>Which vulnerabilities affect us?</p><p>Affected assets, dependency versions and advisory evidence.</p></div>
+<div class="hx-compare-row"><p>What has changed?</p><p>Reassessment when inventory or intelligence changes.</p></div>
+<div class="hx-compare-row"><p>Which fixes are worth investigating?</p><p>Grouped remediation options, potential common upgrades, compatibility considerations and unresolved risk.</p></div>
+<div class="hx-compare-row"><p>Can we trust the absence of a finding?</p><p>Explicit coverage and uncertainty, rather than false reassurance.</p></div>
+</div><p class="note">CVI identifies and recommends. It does not apply patches, change customer systems or accept risk on a customer's behalf. Recommendations require the customer's own compatibility testing and approval.</p></section>
+<section class="wide"><p class="eyebrow">Your estate · your control</p><h2>One product direction. Flexible deployment.</h2><div class="grid three lens-card-grid">
+<article class="card"><h3>Hosted subscription</h3><p>A planned self-service hosted option, with customer-configured assets and defined tenant isolation. Commercial hosting is not yet available.</p></article>
+<article class="card"><h3>Self-hosted appliance</h3><p>Containerised operation on customer infrastructure, with browser configuration and persistent state. Internal evaluation installations have been exercised.</p></article>
+<article class="card"><h3>Restricted-network operation</h3><p>A planned supported path for disconnected environments, using verified local artifacts and signed intelligence imports. Offline evaluation has been exercised.</p></article>
+</div><p>Routine inventory matching and baseline guidance are designed to work without an external AI service. Optional AI-assisted research can supplement evidence within separately authorised boundaries.</p></section>
+<section class="wide proof-strip"><p class="eyebrow">Engineering status</p><h2>A product in evaluation, not a released security service.</h2><p>Internal evaluation builds have exercised container installation, browser setup, matching against a limited set of real published advisories, and grouped remediation guidance. Representative inventory and intelligence coverage, sustained operation and independent security assurance are still being qualified.</p><p>No claim of comprehensive vulnerability coverage, production readiness, commercial availability or guaranteed security is being made. There is no public download or customer subscription at this stage.</p><div class="hx-subnav"><a class="text-link" href="/hexjack/secure-by-design.html">Secure by Design →</a><a class="text-link" href="/hexjack/software-assurance.html">Software assurance →</a><a class="text-link" href="/hexjack/">Explore the Hexjack family →</a></div></section>
+<section class="wide cta"><h2>Interested in Hexjack CVI?</h2><p>Talk to Digital Unity about your software estate, your deployment requirements and potential future evaluation opportunities.</p><a class="button" href="/contact.html" data-track="hexjack-cvi-evaluation-enquiry">Discuss your requirements</a></section></main>
+<footer><div>Digital Unity Limited</div><div><a href="mailto:hello@digitalunity.co.uk">hello@digitalunity.co.uk</a></div></footer>
+<script defer src="/assets/validation.js"></script>
+</body>
+</html>
