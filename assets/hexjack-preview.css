@@ -1,0 +1,42 @@
+/* Scoped to unlinked Hexjack preview pages. Existing site styles are unchanged. */
+.hexjack-preview .hx-crumb { margin-top: 1.6rem; font-size: .82rem; color: var(--muted); }
+.hexjack-preview .hero h1 { max-width: 17ch; }
+.hexjack-preview .hx-hero { display:grid; grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr); gap:3rem; align-items:center; }
+.hexjack-preview .hx-hero h1 { font-size:clamp(2.5rem,5.1vw,4.65rem); }
+.hexjack-preview .hx-visual { background:#fff; border:1px solid var(--line); padding:1.6rem; min-width:0; }
+.hexjack-preview .hx-kicker { font-size:.72rem; font-weight:600; letter-spacing:.12em; text-transform:uppercase; color:var(--muted); margin:0 0 .9rem; }
+.hexjack-preview .hx-flow { display:grid; gap:.55rem; }
+.hexjack-preview .hx-node { padding: .95rem 1rem; border:1px solid var(--line); background:var(--paper); }
+.hexjack-preview .hx-node strong { display:block; font-size:.98rem; }
+.hexjack-preview .hx-node small { display:block; color:var(--muted); font-size:.82rem; }
+.hexjack-preview .hx-arrow { text-align:center; color:#a84008; font-weight:600; line-height:1; }
+.hexjack-preview .hx-node.hx-core { background:#141a21; border-color:#141a21; color:#fff; }
+.hexjack-preview .hx-node.hx-core small { color:#e0e3e6; }
+.hexjack-preview .hx-caption { font-size:.76rem; color:var(--muted); margin:.9rem 0 0; }
+.hexjack-preview .hx-product-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1.35rem; }
+.hexjack-preview .hx-product-card { display:flex; flex-direction:column; background:white; padding:2rem; border:1px solid var(--line); border-top:3px solid #141a21; }
+.hexjack-preview .hx-product-card.lens { border-top-color:#376a83; }
+.hexjack-preview .hx-product-card.cvi { border-top-color:#a85816; }
+.hexjack-preview .hx-product-card h2 { font-size:clamp(1.65rem,2.7vw,2.2rem); }
+.hexjack-preview .hx-status { display:inline-block; align-self:flex-start; font-size:.73rem; font-weight:600; padding:.25rem .55rem; border:1px solid #bfcfd7; color:#315569; background:#f4f8fa; margin-bottom:1.25rem; }
+.hexjack-preview .hx-status.eval { border-color:#dac5af; background:#f9f3eb; color:#78400d; }
+.hexjack-preview .hx-product-card .actions { margin-top:auto; padding-top:1.25rem; }
+.hexjack-preview .hx-subnav { display:flex; flex-wrap:wrap; gap:1.1rem; font-size:.9rem; margin-top:2rem; }
+.hexjack-preview .hx-compare { border:1px solid var(--line); background:white; }
+.hexjack-preview .hx-compare-row { display:grid; grid-template-columns:1fr 1fr; }
+.hexjack-preview .hx-compare-row > * { margin:0; padding:1rem 1.2rem; border-bottom:1px solid var(--line); }
+.hexjack-preview .hx-compare-row > * + * { border-left:1px solid var(--line); }
+.hexjack-preview .hx-compare-row:first-child { background:var(--soft); }
+.hexjack-preview .hx-compare-row:last-child > * { border-bottom:0; }
+.hexjack-preview .hx-evidence { background:#fff; border:1px solid var(--line); padding:1.6rem; }
+.hexjack-preview .hx-evidence h3 { margin-top:1rem; }
+.hexjack-preview .hx-steps { display:grid; gap:1px; background:var(--line); border:1px solid var(--line); grid-template-columns:repeat(4,minmax(0,1fr)); }
+.hexjack-preview .hx-steps article { padding:1.35rem; background:white; }
+.hexjack-preview .hx-steps span { color:#a84008; font-size:.75rem; font-weight:600; }
+.hexjack-preview .hx-steps h3 { margin-top:.75rem; }
+.hexjack-preview .hx-steps p { font-size:.91rem; margin:0; }
+.hexjack-preview .card .text-link { display:inline-block; margin-top:1rem; }
+.hexjack-preview a:focus-visible { outline:2px solid #a84008; outline-offset:4px; }
+@media(max-width:1000px){ .hexjack-preview .hx-hero{grid-template-columns:1fr;gap:2rem;} .hexjack-preview .hx-visual{max-width:40rem;} }
+@media(max-width:850px){ .hexjack-preview .hx-product-grid{grid-template-columns:1fr;} .hexjack-preview .hx-steps{grid-template-columns:repeat(2,minmax(0,1fr));} }
+@media(max-width:500px){ .hexjack-preview .hx-steps{grid-template-columns:1fr;} .hexjack-preview .hx-product-card{padding:1.4rem;} .hexjack-preview .hx-compare-row > *{padding:.8rem;font-size:.85rem;} }
