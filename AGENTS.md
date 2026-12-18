@@ -122,7 +122,8 @@ Current MVP information architecture:
 - `/cases.html` — flagship evidence
 - `/hexjack/` — Products: Hexjack family, Lens and CVI, shared security and assurance
 - `/hexjack-lens/` — Hexjack Lens product area
-- `/hexjack-cvi/` — Hexjack CVI product area; operational use and licensing enquiries
+- `/hexjack-cvi/` — Hexjack CVI product area
+- `/hexjack-cvi/pricing/` — agreed subscriptions and hosted checkout selection
 - `/insights/` — Insights index and articles
 - `/company.html` — approach and principles
 - `/contact.html` — problem-led enquiry path
