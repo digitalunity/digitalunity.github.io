@@ -370,3 +370,7 @@ When a material strategic or evidence question is not answered here:
 ## Product family publication (18 December 2026)
 
 Products and Insights are first-class website navigation. Lens and CVI are publicly presented as operational products; CVI's demonstrated scope includes connected read-only directory monitoring, independent intelligence updates and configured email alerts. Commercial enquiries are open, but pricing, checkout, fulfilment, security assurance and customer-specific deployment approval are separate decisions. No customer identities or findings may be used in public claims without separate approval. Preserve coverage limitations, the distinction between declared dependencies and runtime exposure, and the absence of automatic patching. Do not imply a guaranteed notification or detection interval. The existing `/products/` alias continues to point to `/hexjack/`.
+
+## CVI commercial purchasing
+
+Public subscription pricing is approved in DUE page 187957322, version 3. The later owner decision replaces custom signup with direct reusable GoCardless hosted subscription links. No custom form, database or mail infrastructure. Checkout configuration and verification are described in `docs/CVI-CHECKOUT.md`. No payment URL is active until supplied and verified under ENG-338.

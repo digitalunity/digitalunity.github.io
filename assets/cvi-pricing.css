@@ -1,0 +1,31 @@
+/* CVI subscription selection. No changes to the shared site styles. */
+.cvi-pricing .plans-section{margin-top:4rem}
+.cvi-pricing [hidden]{display:none!important}
+.cvi-pricing .pricing-heading{display:flex;align-items:center;justify-content:space-between;gap:1.5rem;flex-wrap:wrap}
+.cvi-pricing .billing-toggle{display:flex;gap:.4rem;border:1px solid var(--line);padding:.5rem;margin:0;background:#fff}
+.cvi-pricing .billing-toggle legend{font-size:.8rem;font-weight:600;padding:0 .35rem}
+.cvi-pricing .billing-toggle label{display:flex;gap:.35rem;align-items:center;cursor:pointer;padding:.65rem .6rem;font-size:.86rem}
+.cvi-pricing .billing-toggle label:has(input:checked){background:#f2f3f4}
+.cvi-pricing .billing-toggle input{accent-color:#a84008}
+.cvi-pricing .billing-toggle strong{font-size:.74rem;color:#a84008}
+.cvi-pricing .plans-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem;margin-top:2rem}
+.cvi-pricing .plan-card{display:flex;flex-direction:column;min-width:0;padding:1.35rem;background:#fff;border:1px solid var(--line);border-top:3px solid #141a21}
+.cvi-pricing .plan-card.recommended{border:2px solid #a84008;border-top-width:3px}
+.cvi-pricing .plan-recommendation{margin:0 0 1rem;color:#a84008;font-size:.75rem;font-weight:600;text-transform:uppercase;letter-spacing:.07em}
+.cvi-pricing .plan-recommendation.plain{color:var(--muted)}
+.cvi-pricing .plan-card h2{font-size:1.55rem;margin-bottom:.4rem}
+.cvi-pricing .plan-card p{font-size:.9rem}
+.cvi-pricing .plan-price{margin:1rem 0 .25rem;font-size:clamp(1.65rem,2.45vw,2.4rem);font-weight:600;letter-spacing:-.055em;line-height:1.2}
+.cvi-pricing .plan-price span{display:block}
+.cvi-pricing .plan-price small{font-size:.83rem;letter-spacing:normal;font-weight:400;color:var(--muted)}
+.cvi-pricing .plan-billing{font-size:.8rem!important;color:var(--muted);margin:.3rem 0 .9rem}
+.cvi-pricing .plan-assets{font-size:1rem!important;font-weight:600;border-top:1px solid var(--line);padding-top:1rem}
+.cvi-pricing .plan-card .checkout,.cvi-pricing .plan-card>a.button{margin-top:auto}
+.cvi-pricing .checkout .button,.cvi-pricing .plan-card>a.button{display:block;width:100%;text-align:center;box-sizing:border-box;font-family:inherit;font-size:.86rem;white-space:normal}
+.cvi-pricing .checkout-disabled:disabled{cursor:not-allowed;background:#e9e9e9;color:#595959;border-color:#ccc;opacity:1}
+.cvi-pricing .checkout-status{margin:.5rem 0 0;font-size:.75rem!important;color:var(--muted)}
+.cvi-pricing .founding-offer{margin-top:2rem;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:2.5rem;align-items:center;background:#fff;border:1px solid var(--line);border-left:4px solid #a84008;padding:2rem}
+.cvi-pricing .founding-price{max-width:25rem;width:100%;justify-self:end}
+.cvi-pricing button:focus-visible,.cvi-pricing input:focus-visible{outline:2px solid #a84008;outline-offset:3px}
+@media(max-width:1050px){.cvi-pricing .plans-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){.cvi-pricing .plans-grid,.cvi-pricing .founding-offer{grid-template-columns:1fr}.cvi-pricing .founding-offer{padding:1.4rem;gap:1rem}.cvi-pricing .founding-price{justify-self:stretch;max-width:none}.cvi-pricing .billing-toggle{flex-wrap:wrap}.cvi-pricing .plan-price{font-size:2.25rem}}
