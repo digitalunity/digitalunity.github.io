@@ -1,0 +1,20 @@
+# GitHub Pages builds the public HTML site from main.
+# Repository documentation and operational tooling are not website content.
+# Retain the default Jekyll exclusions as well (Jekyll 3 replaces them).
+exclude:
+  - AGENTS.md
+  - README.md
+  - "*.md"
+  - "**/*.md"
+  - "*.markdown"
+  - "**/*.markdown"
+  - docs/
+  - scripts/
+  - .github/
+  - .sass-cache/
+  - .jekyll-cache/
+  - gemfiles/
+  - Gemfile
+  - Gemfile.lock
+  - node_modules/
+  - vendor/
