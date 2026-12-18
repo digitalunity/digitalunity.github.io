@@ -1,0 +1,36 @@
+name: Notify IndexNow after website updates
+on:
+  push:
+    branches: [main]
+    paths:
+      - '**/*.html'
+      - 'sitemap.xml'
+      - 'assets/cvi-checkout-links.json'
+      - '7a9e2b0c6d48f103e5a1b7c92f04d86e.txt'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: indexnow-main
+  cancel-in-progress: true
+jobs:
+  submit:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Validate and notify after publication
+        env:
+          PREVIOUS_SHA: ${{ github.event.before }}
+          EVENT_NAME: ${{ github.event_name }}
+        run: |
+          set -eu
+          if [ "$EVENT_NAME" = workflow_dispatch ] || [ -z "$PREVIOUS_SHA" ] || ! git cat-file -e "$PREVIOUS_SHA^{commit}" || ! git cat-file -e "$PREVIOUS_SHA:7a9e2b0c6d48f103e5a1b7c92f04d86e.txt"; then
+            python3 scripts/submit-indexnow.py --all
+          else
+            python3 scripts/submit-indexnow.py --since "$PREVIOUS_SHA"
+          fi
