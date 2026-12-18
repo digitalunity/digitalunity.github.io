@@ -309,7 +309,10 @@ Do not expose the founder's direct `chris@digitalunity.co.uk` address as the pri
 
 - `index.html` — positioning, symptoms, three-stage overview, evidence and CTA
 - `services.html` — detailed three-stage service model
-- `cases.html` — six flagship proof cases and Hexjack Lens product entry point
+- `cases.html` — six flagship proof cases and Hexjack product family entry point
+- `hexjack/` — public product family landing page with Lens, CVI and shared principles
+- `hexjack-cvi/` — continuous vulnerability intelligence product, operational use and licensing enquiries
+- `insights/` — public insights index and cybersecurity article
 - `hexjack-lens/` — first-class Hexjack Lens product area covering product overview, operation, security, assurance, evidence and deployment
 - `company.html` — approach and principles
 - `contact.html` — problem-led enquiry route
@@ -363,3 +366,7 @@ When a material strategic or evidence question is not answered here:
 2. consult the relevant flagship case-study evidence;
 3. do not guess or silently generalise from industry norms;
 4. update this document when a new decision materially changes how agents should work on the site.
+
+## Product family publication (18 December 2026)
+
+Products and Insights are first-class website navigation. Lens and CVI are publicly presented as operational products; CVI's demonstrated scope includes connected read-only directory monitoring, independent intelligence updates and configured email alerts. Commercial enquiries are open, but pricing, checkout, fulfilment, security assurance and customer-specific deployment approval are separate decisions. No customer identities or findings may be used in public claims without separate approval. Preserve coverage limitations, the distinction between declared dependencies and runtime exposure, and the absence of automatic patching. Do not imply a guaranteed notification or detection interval. The existing `/products/` alias continues to point to `/hexjack/`.
