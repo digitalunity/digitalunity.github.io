@@ -374,3 +374,7 @@ Products and Insights are first-class website navigation. Lens and CVI are publi
 ## CVI commercial purchasing
 
 Public subscription pricing is approved in DUE page 187957322, version 3. The later owner decision replaces custom signup with direct reusable GoCardless hosted subscription links. No custom form, database or mail infrastructure. Checkout configuration and verification are described in `docs/CVI-CHECKOUT.md`. No payment URL is active until supplied and verified under ENG-338.
+
+## Search discoverability
+
+Maintain canonical sitemap, explicit crawler allow rules, evidence-backed structured data and visible customer FAQs. IndexNow configuration and authenticated search-console handover are documented in `docs/SEARCH-DISCOVERY.md`. Keep search visibility separate from indexing and ranking guarantees.
