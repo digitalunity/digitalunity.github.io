@@ -1,0 +1,46 @@
+name: Public source boundary
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Validate tracked public-source paths
+        run: |
+          python3 - <<'PY'
+          import subprocess
+          import sys
+          import re
+          allowed = {
+              '.gitignore', '_config.yml', 'CNAME', 'robots.txt', 'sitemap.xml', 'llms.txt',
+              '.github/workflows/indexnow.yml', '.github/workflows/public-source-boundary.yml',
+              'scripts/submit-indexnow.py',
+          }
+          paths = subprocess.check_output(['git', 'ls-files', '-z']).decode().split('\0')
+          unexpected = []
+          for path in filter(None, paths):
+              if path in allowed:
+                  continue
+              if re.fullmatch(r'[0-9a-f]{32}\.txt', path):
+                  continue
+              if re.fullmatch(r'(?:[a-z0-9-]+/)*[a-z0-9-]+\.html', path):
+                  continue
+              if re.fullmatch(r'assets/(?:[a-zA-Z0-9_-]+/)*[a-zA-Z0-9_.-]+\.(?:css|js|json|svg|png|webp|jpe?g|ico|woff2?)', path):
+                  continue
+              unexpected.append(path)
+          if unexpected:
+              print('Unexpected tracked paths. Review against public source policy.')
+              for path in unexpected:
+                  print(repr(path))
+              sys.exit(1)
+          print('Public source path check passed. Content still requires review before push.')
+          PY
