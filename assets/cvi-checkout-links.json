@@ -1,18 +1,18 @@
 {
   "starter": {
-    "monthly": null,
-    "annual": null
+    "monthly": "https://pay.gocardless.com/BRT01MA48FTHJBGQ1WYD12AKH9QB2",
+    "annual": "https://pay.gocardless.com/BRT01MA48ECJQJDFQM6R01MR59EGQ"
   },
   "professional": {
-    "monthly": null,
-    "annual": null
+    "monthly": "https://pay.gocardless.com/BRT01MA48GVM309WVWHYBCMH41GR0",
+    "annual": "https://pay.gocardless.com/BRT01MA48H232G45G8XMXMCF8E7ZK"
   },
   "business": {
-    "monthly": null,
-    "annual": null
+    "monthly": "https://pay.gocardless.com/BRT01MA48JEMWGBJMZXCBYETTT4ME",
+    "annual": "https://pay.gocardless.com/BRT01MA48K6943V5PQ7R9102P335S"
   },
   "founding": {
-    "monthly": null,
-    "annual": null
+    "monthly": "https://pay.gocardless.com/BRT01MA48M4CCSXWANA9BJZ8DYC9V",
+    "annual": "https://pay.gocardless.com/BRT01MA48MAXR2KNB6F840J26Y45F"
   }
 }
