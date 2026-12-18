@@ -1,0 +1,20 @@
+# Public website source only. Keep local working documents and secrets untracked.
+/docs/
+/AGENTS.md
+/README.md
+*.md
+*.markdown
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.kdbx
+*.zip
+*.tar
+*.tar.gz
+*.bundle
+*.bak
+*.log
+__pycache__/
