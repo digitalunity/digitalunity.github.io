@@ -378,3 +378,7 @@ Public subscription pricing is approved in DUE page 187957322, version 3. The la
 ## Search discoverability
 
 Maintain canonical sitemap, explicit crawler allow rules, evidence-backed structured data and visible customer FAQs. IndexNow configuration and authenticated search-console handover are documented in `docs/SEARCH-DISCOVERY.md`. Keep search visibility separate from indexing and ranking guarantees.
+
+## Public build exclusions
+
+GitHub Pages uses `_config.yml` to exclude repository Markdown documentation and operational scripts, including `AGENTS.md`, `README.md`, `docs/` and `scripts/`, from generated public content. The HTML product and pricing pages, assets, CNAME, robots.txt, sitemap.xml, llms.txt and IndexNow verification file remain public. GitHub repository visibility is separate from website publication; this repository is public, so confidential material belongs in a separately controlled private source.
