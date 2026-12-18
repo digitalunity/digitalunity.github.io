@@ -1,0 +1,22 @@
+# Digital Unity
+
+> Digital Unity Limited is an independent UK operational-systems consultancy and engineering practice, and developer of the Hexjack software product family.
+
+The following are canonical public pages. Consult the current pages for supported capabilities, subscription terms and coverage limitations. Hexjack CVI identifies known vulnerabilities in supported observed inventory; it does not automatically patch systems, guarantee complete coverage, or prove runtime exploitability.
+
+## Products
+- [Hexjack product family](https://digitalunity.co.uk/hexjack/): independent organisational knowledge and vulnerability intelligence products.
+- [Hexjack CVI](https://digitalunity.co.uk/hexjack-cvi/): self-hosted continuous vulnerability intelligence, supported dependency monitoring, independently refreshed advisories, configured email notifications and remediation guidance.
+- [Hexjack CVI pricing](https://digitalunity.co.uk/hexjack-cvi/pricing/): subscription pricing by monitored software assets, monthly and annual billing, purchase links and terms.
+- [Hexjack Lens](https://digitalunity.co.uk/hexjack-lens/): controlled, evidence-backed organisational research through a read-oriented MCP server.
+- [Secure by Design](https://digitalunity.co.uk/hexjack/secure-by-design.html): shared product engineering principles.
+- [Software assurance](https://digitalunity.co.uk/hexjack/software-assurance.html): release-specific evidence and qualification boundaries.
+
+## Insights
+- [Why faster vulnerability patching matters in the age of AI](https://digitalunity.co.uk/insights/shrinking-window-of-vulnerability/): the value of earlier awareness and practical remediation, with an illustrative exposure comparison.
+
+## Company
+- [Digital Unity](https://digitalunity.co.uk/): operational consultancy and engineering.
+- [How we help](https://digitalunity.co.uk/services.html): diagnosis, design and delivery.
+- [Company](https://digitalunity.co.uk/company.html)
+- [Contact](https://digitalunity.co.uk/contact.html)
