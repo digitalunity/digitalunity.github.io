@@ -120,7 +120,10 @@ Current MVP information architecture:
 - `/` — Home / buyer problem / proposition
 - `/services.html` — three-stage engagement model
 - `/cases.html` — flagship evidence
-- `/hexjack-lens/` — first-class Hexjack Lens product area
+- `/hexjack/` — Products: Hexjack family, Lens and CVI, shared security and assurance
+- `/hexjack-lens/` — Hexjack Lens product area
+- `/hexjack-cvi/` — Hexjack CVI product area; operational use and licensing enquiries
+- `/insights/` — Insights index and articles
 - `/company.html` — approach and principles
 - `/contact.html` — problem-led enquiry path
 - `/about.html` — legacy redirect to Company
