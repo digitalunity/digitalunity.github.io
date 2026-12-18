@@ -148,3 +148,8 @@ For material changes:
 The broader Digital Unity strategy and historical evidence live in the user's Digital Unity Obsidian/Google Drive knowledge base. The repository should contain enough context to work safely on the website, but it is not intended to duplicate the complete internal vault.
 
 If a proposed claim or strategic change is not supported by this repository, consult the canonical source material rather than guessing.
+
+
+## Public deployment boundary
+
+`_config.yml` excludes repository Markdown, `docs/` and `scripts/` from the GitHub Pages build. Keep this exclusion policy in place: do not add `.nojekyll` or publish repository-only material as HTML. Check the actual deployment artifact after changing the build configuration; it must not contain `AGENTS.md`, `AGENTS.html`, `README.md`, `docs/` or `scripts/`. The repository itself is public: never treat a Pages exclusion as a confidentiality control or commit sensitive internal information here.
