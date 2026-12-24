@@ -40,3 +40,39 @@
 @media(max-width:1000px){ .hexjack-preview .hx-hero{grid-template-columns:1fr;gap:2rem;} .hexjack-preview .hx-visual{max-width:40rem;} }
 @media(max-width:850px){ .hexjack-preview .hx-product-grid{grid-template-columns:1fr;} .hexjack-preview .hx-steps{grid-template-columns:repeat(2,minmax(0,1fr));} }
 @media(max-width:500px){ .hexjack-preview .hx-steps{grid-template-columns:1fr;} .hexjack-preview .hx-product-card{padding:1.4rem;} .hexjack-preview .hx-compare-row > *{padding:.8rem;font-size:.85rem;} }
+
+/* Hexjack suite product diagrams and comparison pages. */
+.hexjack-preview .hx-card-diagram {margin:1rem 0 1.4rem;padding:1rem;border:1px solid var(--line);background:#f7f9fa;min-width:0;--diagram-accent:#315569;--diagram-tint:#eaf2f6;}
+.hexjack-preview .cvi-diagram {background:#fbf8f4;--diagram-accent:#78400d;--diagram-tint:#f6ecde;}
+.hexjack-preview .hx-card-expansion {color:var(--muted);font-size:.88rem;margin-top:-.35rem;margin-bottom:0;}
+.hexjack-preview .hx-diagram-label {font-size:.72rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--diagram-accent);text-align:center;margin-bottom:.65rem;}
+.hexjack-preview .hx-diagram-sources {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.35rem;}
+.hexjack-preview .hx-diagram-sources>div {min-width:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:.4rem;background:#fff;padding:.65rem .25rem;border:1px solid var(--line);}
+.hexjack-preview .hx-diagram-sources svg {width:24px;height:24px;fill:none;stroke:var(--diagram-accent);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;}
+.hexjack-preview .hx-diagram-sources span {font-size:clamp(.66rem,1.15vw,.79rem);line-height:1.3;overflow-wrap:anywhere;}
+.hexjack-preview .hx-diagram-join {display:grid;grid-template-columns:repeat(3,1fr);height:16px;margin:0 16.67%;}
+.hexjack-preview .hx-diagram-join i {border-bottom:1px solid var(--diagram-accent);position:relative;}
+.hexjack-preview .hx-diagram-join i:first-child {border-left:1px solid var(--diagram-accent);}
+.hexjack-preview .hx-diagram-join i:nth-child(2)::before {content:"";position:absolute;left:50%;top:0;bottom:-7px;border-left:1px solid var(--diagram-accent);}
+.hexjack-preview .hx-diagram-join i:last-child {border-right:1px solid var(--diagram-accent);}
+.hexjack-preview .hx-diagram-feed {margin:7px 0 0;color:var(--diagram-accent);font-size:.7rem;font-weight:600;text-align:center;}
+.hexjack-preview .hx-diagram-core {margin:7px 0 0;background:#141a21;color:#fff;padding:.75rem .5rem;text-align:center;}
+.hexjack-preview .hx-diagram-core strong,.hexjack-preview .hx-diagram-core small {display:block;}
+.hexjack-preview .hx-diagram-core small {color:#e0e3e6;font-size:.74rem;}
+.hexjack-preview .hx-diagram-down {text-align:center;font-weight:600;color:var(--diagram-accent);line-height:1.5;}
+.hexjack-preview .hx-diagram-output {background:var(--diagram-tint);border:1px solid var(--diagram-accent);color:var(--diagram-accent);padding:.65rem .4rem;text-align:center;}
+.hexjack-preview .hx-diagram-output strong {font-size:.88rem;display:block;}
+.hexjack-preview .hx-diagram-output span {font-size:.72rem;display:block;}
+.hexjack-preview .hx-card-diagram figcaption {font-size:.72rem;color:var(--muted);margin:.65rem 0 0;line-height:1.45;}
+.hexjack-preview .hx-card-promise {font-size:1.12rem;line-height:1.4;}
+.hexjack-preview .hx-card-price {font-size:.85rem;color:var(--muted);}
+.hexjack-preview .hx-card-links {gap:.7rem 1.1rem;align-items:flex-start;}
+.hexjack-preview .hx-card-links .text-link {font-size:.87rem;}
+.hexjack-preview .hx-comparison-table {border:1px solid var(--line);background:#fff;overflow-x:auto;}
+.hexjack-preview .hx-comparison-table table {width:100%;border-collapse:collapse;min-width:36rem;text-align:left;font-size:.9rem;}
+.hexjack-preview .hx-comparison-table th,.hexjack-preview .hx-comparison-table td {padding:.9rem;vertical-align:top;border-bottom:1px solid var(--line);}
+.hexjack-preview .hx-comparison-table th {font-weight:600;}
+.hexjack-preview .hx-comparison-table thead th {background:var(--soft);}
+.hexjack-preview .hx-comparison-table tbody tr:last-child>* {border-bottom:0;}
+.hexjack-preview .hx-comparison-table:focus-visible {outline:2px solid #a84008;outline-offset:3px;}
+@media(max-width:500px){.hexjack-preview .hx-card-diagram{padding:.7rem;}.hexjack-preview .hx-diagram-sources>div{padding:.5rem .15rem;}.hexjack-preview .hx-card-links{flex-direction:column;align-items:flex-start;}}
