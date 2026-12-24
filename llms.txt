@@ -15,6 +15,7 @@ The following are canonical public pages. Consult the current pages for supporte
 - [Software assurance](https://digitalunity.co.uk/hexjack/software-assurance.html): release-specific evidence and qualification boundaries.
 
 ## Insights
+- [Securing AI systems: knowing which questions to ask before you build](https://digitalunity.co.uk/insights/securing-ai-systems/): OWASP AISVS, the howtosecure.ai assessment and practical engineering verification of AI security controls.
 - [Why faster vulnerability patching matters in the age of AI](https://digitalunity.co.uk/insights/shrinking-window-of-vulnerability/): the value of earlier awareness and practical remediation, with an illustrative exposure comparison.
 
 ## Company
