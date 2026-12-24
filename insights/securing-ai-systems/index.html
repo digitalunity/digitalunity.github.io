@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Securing AI systems: knowing which questions to ask before you build | Digital Unity</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="A practical guide to defining AI security requirements, using OWASP AISVS and howtosecure.ai to establish a baseline, then turning that baseline into verified engineering controls.">
+<link rel="icon" href="/assets/digital-unity-mark.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/styles.css">
+<link rel="canonical" href="https://digitalunity.co.uk/insights/securing-ai-systems/">
+<meta property="og:site_name" content="Digital Unity">
+<meta property="og:title" content="Securing AI systems: knowing which questions to ask before you build">
+<meta property="og:description" content="A practical guide to defining AI security requirements, using OWASP AISVS and howtosecure.ai to establish a baseline, then turning that baseline into verified engineering controls.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://digitalunity.co.uk/insights/securing-ai-systems/">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://digitalunity.co.uk/assets/digital-unity-social.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Securing AI systems: knowing which questions to ask before you build">
+<meta name="twitter:description" content="A practical guide to defining AI security requirements, using OWASP AISVS and howtosecure.ai to establish a baseline, then turning that baseline into verified engineering controls.">
+<meta name="twitter:image" content="https://digitalunity.co.uk/assets/digital-unity-social.png">
+<meta property="article:published_time" content="2026-12-24">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://digitalunity.co.uk/insights/securing-ai-systems/#article",
+      "headline": "Securing AI systems: knowing which questions to ask before you build",
+      "description": "A practical guide to defining AI security requirements, using OWASP AISVS and howtosecure.ai to establish a baseline, then turning that baseline into verified engineering controls.",
+      "url": "https://digitalunity.co.uk/insights/securing-ai-systems/",
+      "mainEntityOfPage": "https://digitalunity.co.uk/insights/securing-ai-systems/",
+      "image": "https://digitalunity.co.uk/assets/digital-unity-social.png",
+      "datePublished": "2026-12-24",
+      "dateModified": "2026-12-24",
+      "author": {
+        "@type": "Organization",
+        "@id": "https://digitalunity.co.uk/#organization",
+        "name": "Digital Unity Limited",
+        "url": "https://digitalunity.co.uk/"
+      },
+      "publisher": {
+        "@id": "https://digitalunity.co.uk/#organization"
+      },
+      "inLanguage": "en-GB",
+      "citation": [
+        "https://howtosecure.ai/",
+        "https://howtosecure.ai/about",
+        "https://owasp.org/projects/artificial-intelligence-security-verification-standard-aisvs-docs"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://digitalunity.co.uk/insights/securing-ai-systems/#breadcrumbs",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://digitalunity.co.uk/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Insights",
+          "item": "https://digitalunity.co.uk/insights/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Securing AI systems",
+          "item": "https://digitalunity.co.uk/insights/securing-ai-systems/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+.insight-article {width:100%;margin:0;}
+.insight-article .hero h1 {max-width:none;}
+.insight-article section {max-width:none;margin-top:3.5rem;}
+.insight-article .hero {margin-top:0;}
+.insight-article section > p,.insight-article section > ul,.insight-article section > ol {max-width:none;}
+.insight-article .source-link {text-decoration:underline;text-underline-offset:.2em;}
+.insight-article .source-link:hover {color:var(--accent);}
+.ai-security-flow {margin:1.5rem 0;padding:clamp(1rem,3vw,1.6rem);border:1px solid var(--line);background:var(--surface);}
+.ai-security-flow ol {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;padding:0;margin:1rem 0;list-style:none;background:var(--line);border:1px solid var(--line);counter-reset:stage;}
+.ai-security-flow li {counter-increment:stage;padding:1rem;background:var(--paper);margin:0;min-width:0;}
+.ai-security-flow li::before {content:"0" counter(stage);display:block;font-size:.75rem;font-weight:600;color:var(--accent);margin-bottom:.5rem;}
+.ai-security-flow li strong {display:block;margin-bottom:.45rem;}
+.ai-security-flow li span,.ai-security-flow figcaption {font-size:.85rem;color:var(--muted);}
+@media(max-width:850px){.ai-security-flow ol{grid-template-columns:repeat(2,minmax(0,1fr));}}
+@media(max-width:480px){.ai-security-flow ol{grid-template-columns:1fr;}}
+</style>
+</head>
+<body>
+<header>
+  <a class="logo" href="/">DIGITAL UNITY</a>
+  <nav aria-label="Main navigation"><a href="/services.html">How we help</a><a href="/cases.html">Work</a><a href="/hexjack/">Products</a><a href="/insights/">Insights</a><a href="/company.html">Company</a><a href="/contact.html">Contact</a></nav>
+</header>
+<main>
+<article class="insight-article">
+<section class="hero compact-hero wide" aria-labelledby="article-title">
+<p class="eyebrow">AI security insights · Digital Unity · <time datetime="2026-12-24">24 December 2026</time></p>
+<h1 id="article-title">Securing AI systems: knowing which questions to ask before you build</h1>
+<p class="lead">Security begins with understanding what a system is allowed to do, what information it can access and what happens when it fails. For AI-enabled software, those questions are becoming increasingly important. A useful free resource, <a class="source-link" href="https://howtosecure.ai/">howtosecure.ai</a>, helps engineering teams identify a starting set of security requirements for their architecture.</p>
+</section>
+
+<section aria-labelledby="changing-boundary">
+<h2 id="changing-boundary">AI changes the security boundary</h2>
+<p>There is a significant difference between an assistant that generates a draft response, an assistant that searches private business information and an agent that can modify records or execute tools. Each introduces a different set of responsibilities and failure modes.</p>
+<p>An AI system may encounter instructions embedded in retrieved documents, issue descriptions or external content. It may also have access to sensitive information, persistent memory or tools capable of producing consequential side effects. The ability of a model to interpret language does not make it an appropriate authority for deciding access permissions.</p>
+<p>Security therefore needs to be designed into the surrounding application, its integrations and execution environment. We need to understand what the system can read, where it can send information, which actions it can perform and which decisions require human approval.</p>
+</section>
+
+<section aria-labelledby="baseline">
+<h2 id="baseline">A structured starting point for AI security</h2>
+<p>The <a class="source-link" href="https://owasp.org/projects/artificial-intelligence-security-verification-standard-aisvs-docs">OWASP Artificial Intelligence Security Verification Standard (AISVS)</a> provides a framework of verifiable requirements for securing AI-enabled systems throughout their lifecycle. It addresses AI-specific concerns including agent orchestration, model lifecycle, input validation, memory, supply chains and the Model Context Protocol (MCP).</p>
+<p>Not every requirement applies to every architecture. The challenge for a smaller engineering team is often working out which controls are relevant before committing time and resources to implementation.</p>
+<p>AISVS helps establish that baseline, alongside the general application, infrastructure and operational security controls that any software system needs.</p>
+</section>
+
+<section aria-labelledby="resource">
+<p class="eyebrow">Practical engineering resource</p>
+<h2 id="resource">Making the requirements more accessible with howtosecure.ai</h2>
+<p><a class="source-link" href="https://howtosecure.ai/">howtosecure.ai</a> is a free, browser-based tool that helps teams identify relevant AISVS requirements without having to work through the entire standard at the outset.</p>
+<p>The assessment asks teams to select a verification level and describe the capabilities of their system, such as document retrieval, agentic tool use, memory and MCP connections. It then produces a tailored starting list of requirements with implementation guidance. The results can be taken into an engineering backlog using Markdown or Jira-compatible tasks, or printed as a PDF.</p>
+<p>The site does not require registration and states that assessment responses are processed locally in the browser. It is a particularly useful resource to explore during initial design discussions or when reviewing an existing AI integration.</p>
+<div class="actions"><a class="button" href="https://howtosecure.ai/assessment">Explore the AI security assessment</a><a class="source-link" href="https://howtosecure.ai/about">Read the methodology</a></div>
+<p class="note">A scoped checklist is a starting point, not a security assessment or certification. Its applicability still needs to be reviewed against the actual architecture, threat model, deployment environment and organisational obligations.</p>
+</section>
+
+<section aria-labelledby="evidence">
+<h2 id="evidence">Turn security requirements into engineering evidence</h2>
+<p>The value of a security requirement is not that it has been added to a backlog, but that the relevant control has been implemented and its behaviour can be demonstrated.</p>
+<figure class="ai-security-flow" aria-labelledby="flow-title">
+<h3 id="flow-title">From requirements to assurance</h3>
+<ol>
+<li><strong>Understand the system</strong><span>Identify assets, data flows, trust boundaries and permitted actions.</span></li>
+<li><strong>Scope the requirements</strong><span>Choose applicable controls and record their rationale.</span></li>
+<li><strong>Build and verify</strong><span>Implement controls and collect positive and negative test evidence.</span></li>
+<li><strong>Maintain assurance</strong><span>Reassess changes, monitor operation and address new risks.</span></li>
+</ol>
+<figcaption>A practical engineering workflow. Completing a questionnaire is only the beginning.</figcaption>
+</figure>
+<p>Consider an AI assistant that accesses internal documentation and code repositories through an MCP server. Rather than simply stating that access is restricted, the team should be able to demonstrate that:</p>
+<ul>
+<li>Access is restricted to authorised identities and configured sources.</li>
+<li>Content retrieved from those sources cannot expand the application's permissions.</li>
+<li>Read-only boundaries are enforced by the tools and their execution environment, not just by instructions given to the model.</li>
+<li>Unauthorised requests and failure paths are tested, and the evidence behind an answer can be traced to its source.</li>
+</ul>
+<p>These are illustrative engineering checks, not an exhaustive list of AISVS requirements. Systems that can take actions need additional controls appropriate to their authority, including approval boundaries and independently enforced restrictions on side effects.</p>
+</section>
+
+<section aria-labelledby="lifecycle">
+<h2 id="lifecycle">Security is a lifecycle responsibility</h2>
+<p>Controls must remain effective as models, tools, dependencies and configuration change. A previously reviewed AI application can acquire new capabilities or vulnerabilities without a corresponding change to its original design assumptions.</p>
+<p>At Digital Unity, this distinction informs our Secure by Design approach. Hexjack Lens addresses controlled access to organisational evidence, while Hexjack CVI addresses ongoing visibility of known software dependency vulnerabilities. Neither replaces the need for an architecture-specific security assessment or independent verification.</p>
+<p>Requirements define what needs to be achieved. Architecture defines how the boundaries are enforced. Verification provides evidence that the design works. Operational monitoring helps teams recognise when that evidence needs to be revisited.</p>
+<p><strong>Good AI security starts with asking the right questions and continues with proving that the answers remain true.</strong></p>
+</section>
+
+<section aria-labelledby="sources">
+<h2 id="sources">Sources and further reading</h2>
+<ul>
+<li><a class="source-link" href="https://howtosecure.ai/">howtosecure.ai</a>: AI security requirements assessment and implementation guidance.</li>
+<li><a class="source-link" href="https://howtosecure.ai/about">howtosecure.ai methodology</a>: scoping approach, privacy and limitations.</li>
+<li><a class="source-link" href="https://owasp.org/projects/artificial-intelligence-security-verification-standard-aisvs-docs">OWASP AISVS</a>: the underlying standard, verification levels and project documentation.</li>
+<li><a class="source-link" href="/hexjack/secure-by-design.html">Digital Unity: Secure by Design</a>: engineering principles and product-specific assurance boundaries.</li>
+</ul>
+<p class="muted">Resource information checked on 24 December 2026. The tool identifies its requirement set as AISVS v1.01; OWASP currently lists v1.0 as its stable release and v1.01 as under development. Record the exact version used and check the official standard for formal verification work. This article describes the published tool and methodology, not an independent security audit or an assessment of Hexjack against AISVS.</p>
+<p><a class="source-link" href="/insights/">Back to Insights</a></p>
+</section>
+</article>
+</main>
+<footer>
+  <div>Digital Unity Limited</div>
+  <div><a href="mailto:hello@digitalunity.co.uk">hello@digitalunity.co.uk</a></div>
+</footer>
+<script defer src="/assets/validation.js"></script>
+</body>
+</html>
