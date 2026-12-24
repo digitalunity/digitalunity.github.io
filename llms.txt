@@ -5,10 +5,12 @@
 The following are canonical public pages. Consult the current pages for supported capabilities, subscription terms and coverage limitations. Hexjack CVI identifies known vulnerabilities in supported observed inventory; it does not automatically patch systems, guarantee complete coverage, or prove runtime exploitability.
 
 ## Products
-- [Hexjack product family](https://digitalunity.co.uk/hexjack/): independent organisational knowledge and vulnerability intelligence products.
+- [Hexjack product suite](https://digitalunity.co.uk/hexjack/): two independent products, Hexjack Lens for controlled AI knowledge access and Hexjack CVI for continuous vulnerability intelligence.
 - [Hexjack CVI](https://digitalunity.co.uk/hexjack-cvi/): self-hosted continuous vulnerability intelligence, supported dependency monitoring, independently refreshed advisories, configured email notifications and remediation guidance.
+- [CVI vs traditional SCA tools](https://digitalunity.co.uk/hexjack-cvi/compare-sca.html): comparison with developer SCA and SBOM-driven platforms, including Snyk and Dependency-Track; direct dependency monitoring and SBOM-based assessment.
 - [Hexjack CVI pricing](https://digitalunity.co.uk/hexjack-cvi/pricing/): subscription pricing by monitored software assets, monthly and annual billing, purchase links and terms.
 - [Hexjack Lens](https://digitalunity.co.uk/hexjack-lens/): controlled, evidence-backed organisational research through a read-oriented MCP server.
+- [Lens vs individual AI connectors](https://digitalunity.co.uk/hexjack-lens/compare-connectors.html): comparison of separate connectors with a shared controlled research interface.
 - [Secure by Design](https://digitalunity.co.uk/hexjack/secure-by-design.html): shared product engineering principles.
 - [Software assurance](https://digitalunity.co.uk/hexjack/software-assurance.html): release-specific evidence and qualification boundaries.
 
