@@ -137,6 +137,19 @@
 <p class="note">A scoped checklist is a starting point, not a security assessment or certification. Its applicability still needs to be reviewed against the actual architecture, threat model, deployment environment and organisational obligations.</p>
 </section>
 
+<section aria-labelledby="lens-experience">
+<p class="eyebrow">Our experience · Hexjack Lens</p>
+<h2 id="lens-experience">Putting howtosecure.ai to work on a real product</h2>
+<p>At Digital Unity, we wanted to see how useful the assessment would be for software that already has a Secure by Design architecture and an established assurance process. On 24 December 2026, we applied it to <a class="source-link" href="/hexjack-lens/">Hexjack Lens</a>, our read-oriented MCP server for controlled access to organisational knowledge.</p>
+<p>Using an AI-assisted browser workflow informed by our architecture documentation, we completed six assessments. We examined the core retrieval product, a configuration with delegated AI investigation, and the AI-assisted engineering process, each at both the Standard and Advanced verification levels.</p>
+<p>The core product profile returned 70 candidate requirements at Level 2 and 80 at Level 3. Including delegated investigation increased the Advanced profile to 116, while the separate engineering profile added 33 AI-assisted development requirements to the Advanced core baseline. Across the six profiles, we identified 149 distinct candidate requirements from the tool's 282-entry catalogue.</p>
+<p>What we found particularly valuable was not simply the number of requirements returned, but the way the questions encouraged us to think about the boundaries of the system. A product that provides an MCP server has different responsibilities from the AI client that consumes it. An optional investigation provider introduces additional considerations. The use of AI to develop the software introduces a different set of responsibilities again.</p>
+<p>The practical implementation guides are another strength. They help translate a requirement into a discussion about what an appropriate control looks like, how it might be implemented and what evidence an engineering team should retain. The Markdown and Jira-compatible CSV exports gave us structured material to work with alongside our existing threat model, architecture decisions and verification evidence, rather than requiring us to recreate the checklist manually.</p>
+<p>We have retained the assessment results, the questionnaire selections and our rationale so that the exercise can be repeated as the product evolves. Our next step is to review the candidate requirements individually, distinguish product controls from deployment and provider responsibilities, and map applicable requirements to implementation and test evidence.</p>
+<p><strong>For us, howtosecure.ai is a valuable complement to an established security engineering process, as well as a useful starting point for teams building their first AI-enabled system.</strong> It makes a substantial standard more approachable and gives engineers a practical route from architectural questions to requirements they can investigate, discuss and verify.</p>
+<p class="note">These figures describe requirements selected by the questionnaire for our chosen profiles, not vulnerabilities discovered, controls passed or a compliance score. This was a requirements-scoping exercise, not an independent security audit or certification of Hexjack Lens. Automated applicability decisions still require engineering judgement.</p>
+</section>
+
 <section aria-labelledby="evidence">
 <h2 id="evidence">Turn security requirements into engineering evidence</h2>
 <p>The value of a security requirement is not that it has been added to a backlog, but that the relevant control has been implemented and its behaviour can be demonstrated.</p>
@@ -176,7 +189,7 @@
 <li><a class="source-link" href="https://owasp.org/projects/artificial-intelligence-security-verification-standard-aisvs-docs">OWASP AISVS</a>: the underlying standard, verification levels and project documentation.</li>
 <li><a class="source-link" href="/hexjack/secure-by-design.html">Digital Unity: Secure by Design</a>: engineering principles and product-specific assurance boundaries.</li>
 </ul>
-<p class="muted">Resource information checked on 24 December 2026. The tool identifies its requirement set as AISVS v1.01; OWASP currently lists v1.0 as its stable release and v1.01 as under development. Record the exact version used and check the official standard for formal verification work. This article describes the published tool and methodology, not an independent security audit or an assessment of Hexjack against AISVS.</p>
+<p class="muted">Resource information checked on 24 December 2026. The tool identifies its requirement set as AISVS v1.01; OWASP currently lists v1.0 as its stable release and v1.01 as under development. Record the exact version used and check the official standard for formal verification work. The Lens case study uses the tool’s captured v1.01 requirement profiles as a starting point for further engineering review, not as evidence of compliance or an independent security audit.</p>
 <p><a class="source-link" href="/insights/">Back to Insights</a></p>
 </section>
 </article>
